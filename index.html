@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset= »UTF-8 »>
+  <meta name= »viewport » content= »width=device-width, initial-scale=1.0 »>
+  <title>FADIMATOU ZAHRA – Portfolio</title>
+  <style>
+•   *{ margin : 0 ; padding : 0 ; box-sizing : border-box ; font-family : ‘Segoe UI’, Arial, sans-serif ; }
+    Html { scroll-behavior : smooth ; }
+    Body { background : #f9fafb ; color : #1f2937 ; line-height : 1.6 ; }
+    
+    Section { padding : 80px 20px ; opacity : 1 ; transform : translateY(30px) ; transition : all 0.6s ease ; }
+    Section.visible { opacity : 1 ; transform : translateY(0) ; }
+    .container { max-width : 1000px ; margin : 0 auto ; }
+    
+    /* Hero */
+    .hero {
+      Height : 100vh ;
+      Display : flex ;
+      Flex-direction : column ;
+      Align-items : center ;
+      Justify-content : center ;
+      Text-align : center ;
+      Background : linear-gradient(135deg, #667eea 0%, #764ba2 100%) ;
+      Color : white ;
+    }
+    .hero img {
+      Width : 140px ; height : 140px ; border-radius : 50% ;
+      Border : 4px solid white ; margin-bottom : 24px ; box-shadow : 0 10px 30px rgba(0,0,0,0.2) ;
+    }
+    .hero h1 { font-size : 3rem ; margin-bottom : 10px ; }
+    .hero p { font-size : 1.3rem ; opacity : 0.9 ; }
+    .btn {
+      Display : inline-block ; margin-top : 30px ;
+      Padding : 14px 32px ; background : white ; color : #667eea ;
+      Text-decoration : none ; border-radius : 8px ; font-weight : bold ;
+      Transition : transform 0.2s ;
+    }
+    .btn :hover { transform : scale(1.05) ; }
+    
+    /* Sections */
+    H2 { font-size : 2.5rem ; margin-bottom : 20px ; text-align : center ; color : #1f2937 ; }
+    .about p { font-size : 1.1rem ; max-width : 700px ; margin : 0 auto ; text-align : center ; }
+    
+    .projects { background : white ; }
+    .grid {
+      Display : grid ; grid-template-columns : repeat(auto-fit, minmax(280px, 1fr)) ;
+      Gap : 30px ; margin-top : 40px ;
+    }
+    .card {
+      Border : 1px solid #e5e7eb ; border-radius : 12px ; padding : 25px ;
+      Box-shadow : 0 2px 8px rgba(0,0,0,0.05) ;
+      Transition : transform 0.3s, box-shadow 0.3s ;
+    }
+    .card :hover { transform : translateY(-5px) ; box-shadow : 0 8px 20px rgba(0,0,0,0.1) ; }
+    .card h3 { margin-bottom : 10px ; font-size : 1.3rem ; color : #667eea ; }
+    .card a { color : #2563eb ; text-decoration : none ; font-weight : bold ; }
+    
+    .contact { text-align : center ; }
+    .contact a { color : #667eea ; font-size : 1.1rem ; font-weight : 600 ; }
+    
+    Footer {
+      Text-align : center ; padding : 30px ; background : #1f2937 ; color : #9ca3af ;
+    }
+    
+    /* Mobile */
+    @media (max-width : 768px) {
+      .hero h1 { font-size : 2rem ; }
+      H2 { font-size : 2rem ; }
+    }
+  </style>
+</head>
+<body>
+
+  <!--Hero-->
+  <section class="hero">
+    <img src= "#" alt= "Fadimatou Zahra">
+    <h1>FADIMATOU ZAHRA</h1>
+    <p>Étudiante GINIE Informatique L1 – IUT de Douala</p>
+    <p>Développeuse Web & UI Designer en formation</p>
+    <a href= "projets" class= "btn">Voir mes TP</a>
+  </section>
+
+  <!--A propos-->
+  <section class= »about container » id= »apropos »>
+    <h2>À propos</h2>
+    <p>
+      Étudiante en GINIE Informatique L1 à l’IUT (Institut Universitaire de Douala) de Douala. Passionnée par le développement web 
+      et la conception d’interfaces. Je maîtrise HTML, CSS, JavaScript, et Figma. 
+      Mon objectif : créer des sites web simples, utiles et accessibles.</p>
+  </section>
+
+  <!--Projets-->
+  <section class= »projects » id= »projets »>
+    <div class= »container »>
+      <h2>Mes TP / Projets</h2>
+      <div class= »grid »>
+        <div class= »card »>
+          <h3>Site d’apprentissage HTML</h3>
+          <p>Site pédagogique avec cours + exercices HTML de base. HTML + CSS.</p>
+          <a href="https://fadimatouzahra20-rgb.github.io/page-web-d-apprentissage-de-html/">Voir le code →</a>
+        </div>
+        <div class= »card »>
+          <h3>To Do List</h3>
+          <p>Application de gestion de tâches avec ajout/suppression. JavaScript + localStorage.</p>
+          <a href="https://fadimatouzahra20-rgb.github.io/site-de-todo.list/">Voir le code →</a>
+        </div>
+        <div class= »card »>
+          <h3>Site Météo</h3>
+          <p>App qui affiche la météo d’une ville via API. JavaScript + API.</p>
+          <a href= "https://fadimatouzahra20-rgb.github.io/site-web-meteo/">Voir le code →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--Contact-->
+  <section class= »contact container » id= »contact »>
+    <h2>Contact</h2>
+    <p>Email : <a href= »mailto :fadimatouzahra20@gmail.com »>fadimatouzahra20@gmail.com</a></p>
+    <p>GitHub : <a href= »https://github.com/fadimatouzahra20-rgb » target= »_blank »>github.com/fadimatouzahra20-rgb</a></p>
+  </section>
+
+  <footer>
+    © <span id= »year »></span> FADIMATOU ZAHRA – IUT Douala. Tous droits réservés.
+  </footer>
+
+  <script>
+    // 1. Animation fade-in au scroll avec IntersectionObserver
+    const sections = document.querySelectorAll('section');
+    const observer =new IntersectionObserver((entries)=>{
+        entries.forEach(entry =>{
+            if (entry.isIntersecting){
+                entry.target.classList.add('visible');
+            }
+        });
+    },{ threshold:0.2});
+    sections.forEach(section => {
+        observer.oberve(section);
+    });
+    //2.Année auto dans le footer
+    document.getElementById('year').textContent= new Date().getFullYear();
+    </script>
+</body>
+</html>
